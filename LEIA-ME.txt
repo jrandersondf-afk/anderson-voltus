@@ -1,0 +1,12 @@
+ANDERSON VALTUS 2.1 — Placar de líderes
+
+Extraia a pasta e abra index.html no Chrome ou Edge, com aceleração gráfica habilitada. Funciona offline.
+
+JOGAR > escolha o veículo > insira seu nome > entrar na pista.
+W: acelerar | S: frear/marcha à ré | A/D: direção | C: trocar câmera.
+O cronômetro começa na primeira passagem pela linha de chegada. O histórico da sessão mostra as voltas completas em ordem, com a melhor volta destacada.
+O botão SELEÇÃO DE CARROS retorna à garagem. Use MENU na garagem para acessar o menu principal e o placar de líderes.
+O placar registra todas as voltas completas, com nome, veículo, número e tempo. Ordena por tempo crescente e permite filtrar por veículo.
+Os dados são locais, no localStorage do navegador, e não são compartilhados pela internet. Use sempre o mesmo navegador e o mesmo arquivo extraído; em arquivos locais o armazenamento pode variar conforme navegador e caminho. Se o armazenamento estiver bloqueado, os dados ficam disponíveis apenas durante a sessão.
+
+Verificação: sintaxe JavaScript e testes de lógica com DOM, WebGL e armazenamento simulados; navegador de testes bloqueou a abertura do arquivo local.
